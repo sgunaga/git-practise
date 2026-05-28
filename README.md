@@ -1,3 +1,3 @@
 # git-practise
 This is my First repo
-Author- Santosh
+Author- Santosh DG
